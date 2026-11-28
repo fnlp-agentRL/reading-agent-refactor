@@ -1,0 +1,7 @@
+interface:
+  display_name: "Research Topic Dossier"
+  short_description: "Structured research maps and dossiers"
+  default_prompt: "Use $research-topic-dossier to build a structured research map with review-backed taxonomy, evidence ledgers, coverage checks, and a concise synthesis."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,107 @@
+review_or_field_map:
+  title: string
+  year: number
+  authors: string
+  venue: string
+  role: classic_review | recent_review | field_map | perspective
+  coverage_scope: string
+  taxonomy_contribution: string
+  evidence_role: historical_context | current_classification | disputed_boundary | gap_map
+  why_selected: string
+  evidence_level: L0 | L1 | L2 | L3 | L4
+  link: string
+
+project:
+  name: string
+  aliases: array
+  primary_category: string
+  tags: array
+  goal_and_scope: string
+  key_methods_or_technologies: array
+  data_products: array
+  openness_status: open | partially_open | restricted | historical_release | not_verified
+  official_sources: array
+  main_representative_paper: string
+  method_papers: array
+  data_release_papers: array
+  why_selected: string
+  verification_status: verified | partially_verified | insufficiently_verified
+
+database_or_data_resource:
+  name: string
+  aliases: array
+  resource_type: archive | database | repository | benchmark | data portal | official release | other
+  primary_category: string
+  tags: array
+  use: string
+  coverage_or_scope: string
+  access_link: string
+  data_products: array
+  openness_status: open | partially_open | restricted | historical_release | not_verified
+  official_source: string
+  representative_release_or_methods_paper: string
+  why_selected: string
+  verification_status: verified | partially_verified | insufficiently_verified
+
+method_or_technology:
+  name: string
+  aliases: array
+  primary_category: string
+  tags: array
+  problem_addressed: string
+  key_idea: string
+  representative_papers: array
+  typical_inputs_outputs: string
+  strengths: string
+  limitations: string
+  why_selected: string
+  evidence_level: L0 | L1 | L2 | L3 | L4
+
+application_direction:
+  name: string
+  primary_category: string
+  tags: array
+  question_or_use_case: string
+  representative_projects_or_data: array
+  representative_papers: array
+  evidence_type: review | original_research | introduction_lead | database_source
+  why_selected: string
+  limits_of_coverage: string
+
+representative_paper:
+  title: string
+  year: number
+  authors: string
+  venue: string
+  doi_or_arxiv: string
+  primary_category: string
+  tags: array
+  role: foundation | review | method | project | data_release | application | emerging | benchmark | contrasting_evidence
+  why_selected: string
+  key_takeaway: string
+  evidence_role: review_context | introduction_lead | original_claim | data_fact | citation_expansion
+  evidence_level: L0 | L1 | L2 | L3 | L4
+  cited_by: number
+  citations_source: string
+  citations_retrieved_on: YYYY-MM-DD
+  link: string
+
+emerging_hotspot:
+  name: string
+  primary_category: string
+  tags: array
+  signal_sources: array
+  introduction_claims: array
+  cross_checks: array
+  status: candidate | supported | disputed | insufficiently_verified
+  why_selected: string
+  evidence_level: L0 | L1 | L2 | L3 | L4
+
+open_gap:
+  name: string
+  primary_category: string
+  tags: array
+  gap_type: evidence_gap | method_gap | data_gap | taxonomy_gap | reproducibility_gap | application_gap
+  supporting_sources: array
+  why_it_matters: string
+  verification_status: verified | partially_verified | insufficiently_verified

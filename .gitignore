@@ -1,0 +1,23 @@
+node_modules
+dist
+coverage
+.pnpm-store
+.logs
+.run
+.tmp
+.work
+workspace
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+__pycache__
+*.py[cod]
+*.so
+configs/*.local.json
+scripts/*.env
+# Generated legacy filesystem aliases, never maintained source.
+/apps/runtime
+/packages/agents
+compat/bridges/MinerU
+compat/bridges/output_mds

@@ -1,0 +1,26 @@
+{
+  "name": "reading-agent",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.23.0",
+  "scripts": {
+    "dev": "pnpm reading:chat",
+    "start": "pnpm reading:chat",
+    "reading:chat": "pnpm --filter @reading-agent/server reading:chat",
+    "reading:service": "python3 scripts/reading-chat.py",
+    "trace:summary": "tsx scripts/agent-trace-summary.ts",
+    "benchmark:offline-search": "tsx scripts/benchmark-offline-search.ts",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}

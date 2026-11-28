@@ -1,0 +1,21 @@
+{
+  "name": "@reading-agent/server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/reading.ts",
+  "types": "src/reading.ts",
+  "scripts": {
+    "dev": "tsx src/reading.ts",
+    "start": "tsx src/reading.ts",
+    "reading:chat": "tsx src/reading.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --config vitest.config.ts"
+  },
+  "dependencies": {
+    "@reading-agent/core": "workspace:*",
+    "fastify": "^5.6.1",
+    "zod": "^4.1.11"
+  }
+}

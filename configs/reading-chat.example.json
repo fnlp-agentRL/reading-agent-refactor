@@ -1,0 +1,25 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080
+  },
+  "auth": {
+    "allowAnonymous": false,
+    "tokens": {
+      "local-development": "replace-with-a-local-token"
+    }
+  },
+  "llm": {
+    "model": "replace-with-your-model",
+    "baseUrl": "https://example.invalid/v1",
+    "apiKeyEnv": "READING_LLM_API_KEY",
+    "timeoutMs": 3600000,
+    "thinking": false
+  },
+  "dataDir": "./runtime/data",
+  "cacheDir": "./runtime/cache",
+  "skillRoots": ["./resources/reading/skills"],
+  "toolRoots": ["./resources/reading/tools"],
+  "fileRoots": ["./runtime/public"],
+  "backendEnv": {}
+}

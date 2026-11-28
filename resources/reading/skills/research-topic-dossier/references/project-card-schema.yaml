@@ -1,0 +1,74 @@
+project_card:
+  name:
+    type: string
+    required: true
+  aliases:
+    type: array
+    items: string
+  primary_category:
+    type: string
+  tags:
+    type: array
+    items: string
+  scope:
+    type: string
+    required: true
+  goal:
+    type: string
+  key_methods_or_technologies:
+    type: array
+    items: string
+  representative_papers:
+    type: array
+    items:
+      title: string
+      authors: string
+      year: number
+      journal_or_venue: string
+      doi_or_arxiv: string
+      role: flagship-project | data-release | method | application | review
+      evidence_level: L0 | L1 | L2 | L3 | L4
+      cited_by: number
+      citations_source: string
+      citations_retrieved_on: YYYY-MM-DD
+      link: string
+  method_papers:
+    type: array
+    items: string
+  data_release_papers:
+    type: array
+    items: string
+  data_sources:
+    type: array
+    items:
+      name: string
+      resource_type: archive | database | repository | benchmark | data portal | official release | other
+      use: string
+      coverage_or_scope: string
+      url_or_identifier: string
+      evidence_type: paper | official-data-entry | official-documentation | repository | release-note
+      data_product: string
+      access_url: string
+      related_platform_or_instrument: string
+      evidence_level: L0 | L1 | L2 | L3 | L4
+      current_access_status: accessible | restricted | unavailable | not_verified
+  observing_programs:
+    type: array
+    items:
+      facility_or_mission: string
+      instrument_or_mode: string
+      program_id: string
+      data_archive: string
+      data_product: string
+      link: string
+  why_relevant:
+    type: string
+  why_selected:
+    type: string
+  verification_status:
+    type: verified | partially_verified | insufficiently_verified
+  limitations:
+    type: string
+  verification_limits:
+    type: array
+    items: string
